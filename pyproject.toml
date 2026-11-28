@@ -1,8 +1,77 @@
 # Generated from:
-# https://github.com/plone/meta/tree/main/src/plone/meta/default
+# https://github.com/plone/meta/tree/2.x/src/plone/meta/default
 # See the inline comments on how to expand/tweak this configuration file
 [build-system]
 requires = ["setuptools>=68.2,<80", "wheel"]
+
+# START-MARKER-MANUAL-CONFIG
+# Anything from here until END-MARKER-MANUAL-CONFIG
+# will be kept by plone.meta
+
+[project]
+name = "plone.volto"
+version = "6.2.2.dev0"
+description = "Volto integration add-on for Plone"
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Web Environment",
+    "Framework :: Plone",
+    "Framework :: Plone :: 6.2",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+license = "GPL-2.0-only"
+dynamic = ["readme"]
+requires-python = ">=3.10"
+authors = [
+    {name = "Plone Foundation",email = "tisto@plone.org"},
+]
+maintainers = [
+    {name = "Plone Foundation and contributors",email = "plone-developers@lists.sourceforge.net"},
+]
+dependencies = [
+    "Products.CMFPlone",
+    "collective.monkeypatcher",
+    "plone.api",
+    "plone.app.caching",
+    "plone.app.dexterity",
+    "plone.distribution",
+    "plone.restapi>=8.41.0",
+]
+keywords = ["Python", "Plone", "CMS"]
+
+[project.scripts]
+update_locale = "plone.volto.locales.update:update_locale"
+
+[project.entry-points."plone.autoinclude.plugin"]
+target = "plone"
+
+[project.optional-dependencies]
+test = [
+    "Products.CMFPlacefulWorkflow",
+    "plone.app.discussion",
+    "plone.app.iterate",
+    "plone.app.multilingual",
+    "plone.app.robotframework",
+    "plone.app.testing",
+    "plone.app.upgrade",
+    "plone.restapi[test]",
+    "plone.testing",
+    "pytest-plone>=0.5.0",
+    "responses",
+]
+
+[project.urls]
+Source = "https://github.com/plone/plone.volto"
+Issues = "https://github.com/plone/Products.CMFPlone/issues"
+Changelog = "https://github.com/plone/plone.volto/blob/main/CHANGES.md"
+
+[tool.setuptools.dynamic]
+readme = {file = ["README.md", "CHANGES.md"], content-type = "text/markdown"}
+# END-MARKER-MANUAL-CONFIG
 
 [tool.towncrier]
 directory = "news/"

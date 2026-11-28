@@ -31,7 +31,6 @@ import plone.volto  # noQA
 import plone.volto.coresandbox  # noQA
 import Products.CMFPlacefulWorkflow  # noQA
 
-
 # Each fixture stack creates its own site, with its own id, so that the core,
 # coresandbox and migration layers can all stay set up at the same time. The
 # migration stack is based on the stock PLONE_FIXTURE, which always creates

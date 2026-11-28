@@ -2,7 +2,6 @@ from plone import api
 
 import pytest
 
-
 AURORA_PROFILE = "profile-plone.volto:aurora"
 
 

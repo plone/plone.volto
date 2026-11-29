@@ -3,7 +3,6 @@ from plone import api
 import pytest
 import transaction
 
-
 MEMBER_NAME = "member"
 MEMBER_PASSWORD = "secret-password"
 

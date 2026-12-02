@@ -1,10 +1,16 @@
-from plone.app.registry.browser.controlpanel import ControlPanelFormWrapper
-from plone.app.registry.browser.controlpanel import RegistryEditForm
 from plone.restapi.controlpanels import RegistryConfigletPanel
 from plone.volto import _
 from plone.volto.interfaces import IVoltoSettings
 from zope.component import adapter
 from zope.interface import Interface
+
+try:
+    from plone.app.layout.controlpanels.registry import ControlPanelFormWrapper
+    from plone.app.layout.controlpanels.registry import RegistryEditForm
+except ModuleNotFoundError:
+    # Plone 6.2
+    from plone.app.registry.browser.controlpanel import ControlPanelFormWrapper
+    from plone.app.registry.browser.controlpanel import RegistryEditForm
 
 
 class VoltoSettingsEditForm(RegistryEditForm):

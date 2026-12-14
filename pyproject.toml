@@ -10,7 +10,7 @@ requires = ["setuptools>=68.2,<83", "wheel"]
 
 [project]
 name = "plone.volto"
-version = "6.2.2"
+version = "6.2.3.dev0"
 description = "Volto integration add-on for Plone"
 classifiers = [
     "Development Status :: 5 - Production/Stable",

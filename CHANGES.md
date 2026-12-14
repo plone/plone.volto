@@ -9,6 +9,15 @@
 
 <!-- towncrier release notes start -->
 
+## 6.2.2 (2026-12-13)
+
+
+### Internal
+
+- Move package metadata from `setup.py` to `pyproject.toml` @plone 
+- Remove some deprecation warnings.
+  @ale-rt 
+
 ## 6.2.1 (2026-11-17)
 
 
